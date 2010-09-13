@@ -1,1 +1,5 @@
 Welcome to the dtl wiki!
+
+dtl's documents are following.
+
+http://code.google.com/p/dtl-cpp/
