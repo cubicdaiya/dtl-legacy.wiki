@@ -1,5 +1,0 @@
-Welcome to the dtl wiki!
-
-dtl's documents are following.
-
-"dtl-cpp - Project Hosting on Google Code":http://code.google.com/p/dtl-cpp/
