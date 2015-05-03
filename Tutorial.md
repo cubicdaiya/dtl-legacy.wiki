@@ -4,7 +4,7 @@
 
 It is easy to use dtl. All you have to do for using dtl is including dtl.hpp in the source archive.
 
-```
+```c++
 #include "dtl/dtl.hpp"
 ```
 
@@ -12,7 +12,7 @@ It is easy to use dtl. All you have to do for using dtl is including dtl.hpp in 
 
 First of all, calculate the difference between two strings.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("abc");
@@ -47,7 +47,7 @@ This calculates Edit Distance and LCS and SES of two strings received as command
 
 When one string is "abc" and another string "abd", the output of strdiff is following.
 
-```
+```bash
 $ ./strdiff abc abd
 editDistance:2
 LCS:ab
@@ -69,7 +69,7 @@ In the previous example, the string data compared,
 
 dtl can also compare two int vectors like following example.
 
-```
+```c++
 int a[10] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
 int b[10] = {3, 5, 1, 4, 5, 1, 7, 9, 6, 10};
 std::vector<int> A(&a[0], &a[10]);
@@ -88,7 +88,7 @@ This function is that dtl merges three sequences.
 
 Additionally dtl detects the confliction.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("qqqabc");
@@ -105,7 +105,7 @@ std::cout << "result:" << diff3.getMergedSequence() << std::endl;
 
 When the above code is executed, the output is following.
 
-```
+```console
 result:qqqabcdef
 ```
 
@@ -115,7 +115,7 @@ If you want to know in more detail, please see examples/strdiff3.cpp in the sour
 
 dtl can also translates one sequence to another sequence with SES.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("abc");
@@ -129,7 +129,7 @@ string s2 = d.patch(s1);
 When the above code is executed, s2 becomes "abd".
 The SES of A("abc") and B("abd") is following.
 
-```
+```console
 Common a
 Common b
 Delete c
@@ -145,7 +145,7 @@ Please see dtl's header files about the data structure of SES.
 
 dtl can also treat difference as Unified Format. See the following example.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("acbdeaqqqqqqqcbed");
@@ -158,7 +158,7 @@ d.printUnifiedFormat();  // print a difference as Unified Format.
 
 The difference as Unified Format of "acbdeaqqqqqqqcbed" and "acebdabbqqqqqqqabed" is following.
 
-```
+```diff
 @@ -1,9 +1,11 @@
  a
  c
@@ -185,7 +185,7 @@ The difference as Unified Format of "acbdeaqqqqqqqcbed" and "acebdabbqqqqqqqabed
 
 The data structure Unified Format is following.
 
-```
+```c++
 /**
  * Structure of Unified Format Hunk
  */
@@ -205,7 +205,7 @@ and examples/unidiff.cpp and dtl's header files in the source archive.
 
 In addtion, dtl has the function translates one sequence to another sequence with Unified Format.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("abc");
@@ -222,7 +222,7 @@ The uniPatch function translates a sequence as argument with Unified Format bloc
 
 For this example, "abc" is translated to "abd" with the following Unified Format block.
 
-```
+```diff
 @@ -1,3 +1,3 @@
  a
  b
@@ -240,7 +240,7 @@ But this function is could use when the compared data type is std::vector.
 
 When you use this function, you may call this function before calling compose function.
 
-```
+```c++
 typedef char elem;
 typedef  std::vector<elem> sequence;
 sequence A;
@@ -269,7 +269,7 @@ dtl provides other way. It is the way of calculating unserious difference.
 
 For example, The normal SES of "abc" and "abd" is following.
 
-```
+```console
 Common a
 Common b
 Delete c
@@ -278,7 +278,7 @@ Add    d
 
 The unserious SES of "abc" and "abd" is following.
 
-```
+```console
 Delete a
 Delete b
 Delete c
@@ -298,7 +298,7 @@ As a result, all difference is not unserious difference when unserious differenc
 
 When you use this function, you may call this function before calling compose function.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("abc");
@@ -317,7 +317,7 @@ because the calculation of edit distance is lighter than the calculation of LCS 
 
 When you use this function, you may call this function before calling compose function.
 
-```
+```c++
 typedef char elem;
 typedef std::string sequence;
 sequence A("abc");
