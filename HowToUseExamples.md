@@ -11,7 +11,7 @@ dtl uses SCons for building examples and tests. If you build and execute example
 
 strdiff calculates a difference between two string sequences, but multi byte is not supported.
 
-```
+```bash
 $ cd dtl/examples
 $ scons strdiff
 $ ./strdiff acbdeacbed acebdabbabed
@@ -39,7 +39,7 @@ $
 
 intdiff calculates a diffrence between two int arrays sequences.
 
-```
+```bash
 $ cd dtl/examples
 $ scons intdiff
 $ ./intdiff # There are data in intdiff.cpp
@@ -70,7 +70,7 @@ $
 unidiff calculates a diffrence between two text file sequences,
 and output the difference between files with unified format.
 
-```
+```bash
 $ cd dtl/examples
 $ scons unidiff
 $ cat a.txt
@@ -132,7 +132,7 @@ $
 unistrdiff calculates a diffrence between two string sequences.
 and output the difference between strings with unified format.
 
-```
+```bash
 $ cd dtl/examples
 $ scons unistrdiff
 $ ./unistrdiff acbdeacbed acebdabbabed
@@ -161,7 +161,7 @@ $
 strdiff3 merges three string sequence and output the merged sequence.
 When the confliction has occured, output the string "conflict.".
 
-```
+```bash
 $ cd dtl/examples
 $ scons strdiff3
 $ ./strdiff3 qabc abc abcdef
@@ -171,7 +171,7 @@ $
 
 ### conflict occured
 
-```
+```bash
 $ ./strdiff3 adc abc aec
 conflict.
 $
@@ -181,7 +181,7 @@ $
 
 intdiff3 merges three integer sequence(vector) and output the merged sequence.
 
-```
+```bash
 $ cd dtl/examples
 $ scons intdiff3
 $ ./intdiff3
@@ -198,7 +198,7 @@ $
 patch is the test program. Supposing that there are two strings is called by A and B,
 patch translates A to B with Shortest Edit Script or unified format difference.
 
-```
+```bash
 $ cd dtl/examples
 $ scons patch
 $ ./patch abc abd
@@ -216,7 +216,7 @@ $
 fpatch is the test program. Supposing that there are two files is called by A and B,
 fpatch translates A to B with Shortest Edit Script or unified format difference.
 
-```
+```bash
 $ cd dtl/examples
 $ scons fpatch
 $ cat a.txt
