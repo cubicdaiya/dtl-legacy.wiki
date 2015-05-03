@@ -6,7 +6,7 @@ dtl uses [googletest](http://code.google.com/p/googletest/) and [SCons](http://w
 
 If you build test programs for dtl, execute 'scons' in test direcotry.
 
-```
+```bash
 $ GTEST_ROOT=${gtest_root_dir} scons
 ```
 
@@ -14,14 +14,14 @@ $ GTEST_ROOT=${gtest_root_dir} scons
 
 If you execute all tests for dtl, execute 'scons check' in test direcotry. (it is necessary that gtest is compiled)
 
-```
+```bash
 $ GTEST_ROOT=${gtest_root_dir} scons check
 ```
 
 If you execute sectional tests, you may exeucte 'dtl\_test' directly after you execute 'scons'.
 Following command is the example for testing only Strdifftest.
 
-```
+```bash
 $ ./dtl_test --gtest_filter='Strdifftest.*'
 Note: Google Test filter = Strdifftest.*
 [==========] Running 19 tests from 1 test case.
